@@ -1,0 +1,60 @@
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Python virtual environment
+# =========================
+venv/
+.venv/
+env/
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Local database
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# User sessions / generated data
+# =========================
+sessions/*
+!sessions/.gitkeep
+
+# =========================
+# Uploaded files
+# =========================
+uploads/audio/*
+!uploads/audio/.gitkeep
+
+uploads/pdfs/*
+!uploads/pdfs/.gitkeep
+
+# =========================
+# Generated reports / temporary files
+# =========================
+*.tmp
+*.temp
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
